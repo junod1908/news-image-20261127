@@ -614,79 +614,79 @@ STORIES = [
      "Oceania", 172.0, -41.0, False),
     (2, "EU: 24 states back EUR 45bn Ukraine loan", "Al Jazeera", "OFFICIAL",
      "early Fri", "Europe", 4.4, 50.8, False),
-    (3, "Australia sanctions two over IRGC synagogue arson", "DFAT", "OFFICIAL",
+    (3, "Australia sanctions two over IRGC arson", "DFAT", "OFFICIAL",
      "27 Nov", "Oceania", 149.0, -35.3, False),
     (4, "Araghchi calls Kuwait attack \u201csuspicious\u201d", "Al Jazeera", "CLAIM",
      "27 Nov", "Middle East", 51.4, 35.7, True),
-    (5, "India invokes UAPA against Zakir Naik foundation", "Indian Express",
+    (5, "India invokes UAPA on Naik foundation", "Indian Express",
      "REPORTED", "03:23", "Asia", 77.2, 28.6, False),
     (6, "Huawei teases next-gen AI memory chip", "AFP / The Star", "REPORTED",
      "02:00", "Asia", 114.0, 22.5, False),
-    (7, "Tokyo core inflation quickens to 2.9% in November", "Kyodo",
+    (7, "Tokyo core inflation quickens to 2.9%", "Kyodo",
      "REPORTED", "27 Nov", "Asia", 139.7, 35.7, False),
-    (8, "Japan Senate to vote on censuring minister Seki", "Kyodo",
+    (8, "Japan Senate to vote on censuring Seki", "Kyodo",
      "REPORTED", "27 Nov", "Asia", 141.5, 37.5, False),
-    (9, "Global shares steady; dollar eyes third monthly gain", "Reuters",
+    (9, "Shares steady; dollar up for third month", "Reuters",
      "REPORTED", "02:00", "Global", 0.0, 51.5, False),
-    (10, "Black Friday: 182.7m shoppers expected in US", "NRF", "REPORTED",
+    (10, "182.7m to shop Thanksgiving weekend", "NRF", "REPORTED",
      "27 Nov", "N. America", -95.0, 39.0, False),
     (11, "Spain election campaign ends at midnight", "EFE", "REPORTED",
      "27 Nov", "Europe", -3.7, 40.4, False),
     (12, "Australia\u2013Fiji security alliance takes effect", "SBS", "OFFICIAL",
      "03:32", "Oceania", 178.4, -17.7, False),
-    (13, "Seoul repatriates N. Korean boat; one crewman stays", "Yonhap",
+    (13, "Seoul returns N. Korean boat; one stays", "Yonhap",
      "REPORTED", "02:44", "Asia", 127.0, 37.5, False),
-    (14, "S. Korea school workers strike hits meals, care", "SBS",
+    (14, "S. Korea school strike hits meals, care", "SBS",
      "REPORTED", "03:02", "Asia", 127.0, 37.5, False),
-    (15, "S. Korea police raid Justice Ministry in leak probe", "SBS",
+    (15, "S. Korea police raid Justice Ministry", "SBS",
      "REPORTED", "03:02", "Asia", 127.0, 37.5, False),
     (16, "S. Korean markets volatile amid AI doubts", "Yonhap", "REPORTED",
      "02:33", "Asia", 127.0, 37.5, False),
-    (17, "China\u2013Mongolia\u2013Russia train reaches Ulaanbaatar", "CGTN",
+    (17, "Three-nation train reaches Ulaanbaatar", "CGTN",
      "OFFICIAL", "01:24", "Asia", 106.9, 47.9, False),
-    (18, "Philippines eyes fuel rollback up to PHP 3.50 a litre", "GMA",
+    (18, "Philippines eyes fuel rollback of \u20b13.50", "GMA",
      "REPORTED", "02:30", "Asia", 121.0, 14.6, False),
-    (19, "Heavy rain batters Okinawa; disaster alert issued", "Kyodo",
+    (19, "Heavy rain batters Okinawa; alert issued", "Kyodo",
      "REPORTED", "27 Nov", "Asia", 127.7, 26.2, False),
-    (20, "India sets special Parliament session from Nov 30",
+    (20, "India sets special session from Nov 30",
      "Hindustan Times", "REPORTED", "03:40", "Asia", 80.0, 30.5, False),
     (21, "Delhi air stays \u201cpoor\u201d as AQI hits 220", "Hindustan Times",
      "REPORTED", "08:00", "Asia", 74.5, 26.5, False),
-    (22, "\u201cSunrise on the Reaping\u201d takes $85m at Thanksgiving",
-     "Malay Mail", "REPORTED", "01:58", "N. America", -95.0, 38.0, False),
-    (23, "BIGBANG track ruled unfit for KBS broadcast", "Nonol",
+    (22, "\u201cSunrise on the Reaping\u201d eyes $85m", "Malay Mail",
+     "REPORTED", "01:58", "N. America", -95.0, 38.0, False),
+    (23, "BIGBANG track ruled unfit for KBS", "Nonol",
      "REPORTED", "00:30", "Asia", 127.0, 37.5, False),
-    (24, "Labour holds Harpurhey in council by-election",
+    (24, "Labour holds Harpurhey by-election",
      "Manchester Evening News", "REPORTED", "01:22", "Europe", -2.2, 53.5,
      True),
-    (25, "Puerto Rico unions call National Indignation march", "EFE",
+    (25, "Puerto Rico unions march in indignation", "EFE",
      "REPORTED", "27 Nov", "LatAm", -66.4, 18.2, False),
-    (26, "Magnitude 5.3 quake strikes off Solomon Islands",
+    (26, "Magnitude 5.3 quake off Solomon Islands",
      "VolcanoDiscovery", "REPORTED", "00:52", "Oceania", 160.0, -9.0, False),
-    (27, "\u201cWhite Blast\u201d tops Korean box office for ninth day", "Yonhap",
+    (27, "\u201cWhite Blast\u201d tops Korean box office", "Yonhap",
      "REPORTED", "00:41", "Asia", 127.0, 37.5, False),
-    (28, "New Music Friday: Stones, Gabriel, Cliff Richard",
+    (28, "New Music Friday: Stones, Gabriel, Cliff",
      "Official Charts", "REPORTED", "out today", "Europe", -2.0, 52.8,
      False),
-    (29, "China unveils \u201cworld-first\u201d flexible coal tech", "China.com.cn",
+    (29, "China unveils \u201cworld-first\u201d coal tech", "China.com.cn",
      "OFFICIAL", "02:54", "Asia", 116.4, 39.9, False),
-    (30, "S. Korean bond yields steady on Friday morning", "Yonhap",
+    (30, "S. Korean bond yields steady Friday", "Yonhap",
      "REPORTED", "02:42", "Asia", 127.0, 37.5, False),
-    (31, "Trump: victory over Iran \u201cat hand\u201d, deal offered",
+    (31, "Trump: victory over Iran \u201cat hand\u201d",
      "Times of Israel", "CLAIM", "01:00", "N. America", -80.0, 26.5, True),
-    (32, "Arab states condemn IS attack in Syria\u2019s Hasakah", "Arab News",
+    (32, "Arab states condemn IS attack in Hasakah", "Arab News",
      "REPORTED", "03:13", "Middle East", 40.7, 36.5, True),
-    (33, "Saudi coalition downs Houthi drone headed south", "Khaleej Times",
+    (33, "Saudi coalition downs Houthi drone", "Khaleej Times",
      "CLAIM", "03:23", "Middle East", 46.7, 24.6, True),
-    (34, "Ecuador early voting continues for local polls", "EFE",
+    (34, "Ecuador early voting for local polls", "EFE",
      "REPORTED", "27 Nov", "LatAm", -77.0, -0.2, False),
-    (35, "Trump backs Huang\u2019s \u201csecond term\u201d at Nvidia", "Bloomberg",
+    (35, "Trump backs Huang\u2019s \u201csecond term\u201d", "Bloomberg",
      "REPORTED", "00:39", "N. America", -82.0, 28.5, True),
     (36, "Guadalajara book fair previews 40th edition", "EFE", "REPORTED",
      "27 Nov", "LatAm", -103.3, 20.7, False),
     (37, "DRC Ebola tops 12,000 cases; 5,904 dead", "KivuMedia",
      "REPORTED", "01:15", "Africa", 25.0, -2.0, True),
-    (38, "S. Korea discloses two submarines under repair", "Yonhap",
+    (38, "S. Korea: two submarines under repair", "Yonhap",
      "REPORTED", "00:45", "Asia", 127.0, 37.5, True),
 ]
 
@@ -702,9 +702,8 @@ LEADS = [
          kicker="BRUSSELS  \u00b7  EUROPE",
          head="24 states back a EUR 45bn loan for Ukraine",
          body=("Early in Brussels, 24 member states back a EUR 45 billion "
-               "loan to keep Ukraine funded \u2014 a breakthrough after a "
-               "summit that ended in disarray."),
-         source="Al Jazeera / European Council", badge="OFFICIAL",
+               "loan to keep Ukraine funded."),
+         source="Al Jazeera", badge="OFFICIAL",
          utc="early Friday"),
     dict(num=3,
          kicker="CANBERRA  \u00b7  AUSTRALIA",
@@ -1032,7 +1031,7 @@ FOOTER_LINES = [
     ("FLAGGED STORIES \u2014 ", None,
      "reported 27 Nov, but read with care: #4 Araghchi quote, time "
      "unpinned \u00b7 #24 result out 27 Nov, vote 26 Nov \u00b7 #31 / #35 "
-     "Thu night US time \u00b7 #32 attack likely 26 Nov \u00b7 #33 "
+     "Thu night US time \u00b7 #32 attack Wed 25 Nov \u00b7 #33 "
      "live-blog, hour unclear"),
     ("", None,
      "#37 Ebola death toll updated 27 Nov (12,000 cases already reported "
@@ -1123,18 +1122,20 @@ def draw_list(img, y0):
             img.text(cx + (20 - nw) // 2, ry + 11, str(num), "sans_b", 10,
                      hx("#ffffff"))
             hx0 = cx + 25
-            # badge at the right end of the headline line
+            # badge at the right end of the sub line, so the headline
+            # gets the full column width (Checker: 35/35 headlines
+            # truncated when the badge sat on the headline line).
             bw = int(get_font("sans_b").text_width(badge, 8)) + 10
             bx = cx + 328 - 4 - bw
-            draw_badge(img, bx, ry + 1, badge,
+            draw_badge(img, bx, ry + 9, badge,
                        BADGE_COLORS[badge], size=8)
             if warn:
-                warn_mark(img, bx - 10, ry + 8, r=6)
-            hl = truncate(img, head, "sans_b", 12,
-                          328 - 25 - bw - 10 - (18 if warn else 0))
+                warn_mark(img, bx - 10, ry + 15, r=6)
+            hl = truncate(img, head, "sans_b", 12, 328 - 25 - 4)
             img.text(hx0, ry + 12, hl, "sans_b", 12, hx(INK))
             sub = src + " \u00b7 " + utc
-            sub = truncate(img, sub, "sans", 9, 328 - 25)
+            sub = truncate(img, sub, "sans", 9,
+                           328 - 25 - bw - 10 - (18 if warn else 0))
             img.text(hx0, ry + 21, sub, "sans", 9, hx(MUTED))
             ry += 21
 

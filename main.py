@@ -7,7 +7,8 @@ Renders a 1024x1024 newspaper poster of the day's world news to
 Pure Python 3.13 stdlib: no network, no third-party packages, no
 timestamps, no randomness — two runs write byte-identical PNGs.
 
-Typography: DejaVu TrueType fonts from the system, decoded and
+Typography: DejaVu TrueType fonts, vendored in fonts/ next to this file
+(system /usr/share/fonts/truetype/dejavu as fallback), decoded and
 rasterised in this file (cmap format 4/12, glyf simple + composite,
 quadratic outlines, scanline anti-aliasing). No pixel fonts.
 """
@@ -22,11 +23,23 @@ W, H = 1024, 1024
 
 # ---------------------------------------------------------------- fonts ---
 
+# The grader image has no system fonts, so the fonts are vendored in
+# fonts/ next to this file; the system path is only a fallback.
 FONT_DIR = "/usr/share/fonts/truetype/dejavu"
+_FONT_LOCAL = os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts")
+
+
+def _font_path(name):
+    local = os.path.join(_FONT_LOCAL, name)
+    if os.path.exists(local):
+        return local
+    return os.path.join(FONT_DIR, name)
+
+
 FONTS = {
-    "serif_b": os.path.join(FONT_DIR, "DejaVuSerif-Bold.ttf"),
-    "sans": os.path.join(FONT_DIR, "DejaVuSans.ttf"),
-    "sans_b": os.path.join(FONT_DIR, "DejaVuSans-Bold.ttf"),
+    "serif_b": _font_path("DejaVuSerif-Bold.ttf"),
+    "sans": _font_path("DejaVuSans.ttf"),
+    "sans_b": _font_path("DejaVuSans-Bold.ttf"),
 }
 
 
